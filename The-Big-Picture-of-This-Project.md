@@ -6,6 +6,6 @@ The following goals are contained in this step:
 * Extensive test over major embeded platform such as Raspberry PI and other PI's
 ---
 ### The next step is to add IOT related features to the platform, including
-* Industry bus supports such as modbus, zigbee, and BACNet, and so on...
+* Industry bus supports such as MODBUS, Zigbee, and BACNet, and so on...
 * Adding more transport protocol to the RPC system, especially HTTP transport layer.
 * Adding other language support such as Python, for even easier development experience.
