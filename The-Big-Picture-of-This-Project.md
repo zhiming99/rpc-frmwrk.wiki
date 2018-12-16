@@ -12,4 +12,4 @@ The following goals are contained in this step:
 * Structured persistent storage suitable for IOT system.
 ---
 ### Welcome to Join this Project !
-### 如果您有兴趣和热情的话，非常欢迎您的加入！ 
+### 非常欢迎您的加入！ 
