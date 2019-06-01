@@ -10,8 +10,8 @@
    Intel i386, 32bit
 
 ## Architecture to support:
-   ArmV7, 32bit
-   Intel X86_64, 64bit
+*    ArmV7, 32bit & 64bit
+*    Intel X86_64, 64bit
 
 ## Platform to support:
 *    Linux
