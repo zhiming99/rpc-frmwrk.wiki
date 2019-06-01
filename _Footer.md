@@ -1,5 +1,5 @@
 ## Performance:
- 1. IPC: around 1.5ms/per echo request for debug version, and 0.6ms/per echo request on an i7-7700Hq laptop.
+ 1. IPC: around 1.5ms/per echo request for debug version, and 0.6ms/per echo request with O2 optimization on an i7-7700Hq laptop.
  2. RPC: around 5 ms/per echo request for debug version
 
 ## Memory: 
@@ -11,4 +11,8 @@
 ## Architecture to support:
    ArmV7, 32bit
    Intel X86_64, 64bit
+
+## Platform to support:
+*    Linux
+*    Windows
 
