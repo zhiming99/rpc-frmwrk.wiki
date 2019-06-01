@@ -1,1 +1,14 @@
-Hello, World!
+## Performance:
+ 1. IPC: around 1.5ms/per echo request for debug version, and 0.6ms/per echo request on an i7-7700Hq 2.8G laptop.
+ 2. RPC: around 5 ms/per echo request for debug version
+
+## Memory: 
+ Average of 10MB resident memory and 70 virtual memory, with 7 threads. It is expected shrink to 4 threads if necessary.
+
+## Tested Architecture:
+   Intel i386, 32bit
+
+## Architecture to support:
+   ArmV7, 32bit
+   Intel X86_64, 64bit
+
