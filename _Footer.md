@@ -3,7 +3,7 @@
  1. IPC: around 1.5ms/per echo request for debug version, and 0.6ms/per echo request with O2 optimization on an i7-7700Hq laptop. There should have big space for performance improvement.
  2. RPC: around 5 ms/per echo request for debug version.
 
-## Memory: 
+## Memory usage: 
  Average of 10MB resident memory and 70MB virtual memory, with 7 threads. It is expected shrink to 4 threads when necessary.
 
 ## Tested Architecture:
