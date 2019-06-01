@@ -9,11 +9,11 @@
 ## Tested Architecture:
    Intel i386, 32bit
 
-## Architecture to support:
+## Architectures to support:
 *    ArmV7, 32bit & 64bit
 *    Intel X86_64, 64bit
 
-## Platform to support:
+## Platforms to support:
 *    Linux
 *    Windows
 
