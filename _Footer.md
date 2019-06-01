@@ -4,7 +4,7 @@
  2. RPC: around 5 ms/per echo request for debug version.
 
 ## Memory: 
- Average of 10MB resident memory and 70 virtual memory, with 7 threads. It is expected shrink to 4 threads when necessary.
+ Average of 10MB resident memory and 70MB virtual memory, with 7 threads. It is expected shrink to 4 threads when necessary.
 
 ## Tested Architecture:
    Intel i386, 32bit
