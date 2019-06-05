@@ -10,3 +10,6 @@
 * For RPC, make sure the hwdesc.json has the right ip address specified. Besides hwdesc.json, you also need to link [router.json](https://github.com/zhiming99/rpc-frmwrk/blob/master/test/router/router.json) under `test\debug` and then run the following commands on the client side and server side respectively
    * `LD_LIBRARY_PATH=./ ./hwsvrsmk; LD_LIBRARY_PATH=./ ./rpcrouter -r 2`
    * `LD_LIBRARY_PATH=./ ./rpcrouter -r 1; LD_LIBRARY_PATH=./ ./hwclismk`
+
+* If you want the clients from remote and local to access the server at the same time, you can just follow the RPC setup.
+* `rpcrouter`'s option 2 is to run on the server side and option 1 is to run on the client side. If you want both side to host some object server, you can use `rpcrouter -r 3` for this purpose.
