@@ -8,7 +8,7 @@
    * `dbus-run-session bash`
    * run all the helloworld binaries from this shell or its forks.
    * if your dbus version is old, you may need to set the environment manually following [this artical](https://www.cnblogs.com/chutianyao/p/3770627.html)
-* For RPC, make sure the hwdesc.json has the right ip address specified. Besides hwdesc.json, you also need to link [router.json](https://github.com/zhiming99/rpc-frmwrk/blob/master/test/router/router.json) under `test\debug` and then run the following commands on the client side and server side respectively
+* For RPC, you need to build the [router](https://github.com/zhiming99/rpc-frmwrk/blob/master/test/router) project first. And then make sure the hwdesc.json has the right ip address specified. Besides hwdesc.json, you also need to link [router.json](https://github.com/zhiming99/rpc-frmwrk/blob/master/test/router/router.json) under `test\debug` and then run the following commands on the client side and server side respectively
    * `LD_LIBRARY_PATH=./ ./hwsvrsmk; LD_LIBRARY_PATH=./ ./rpcrouter -r 2`
    * `LD_LIBRARY_PATH=./ ./rpcrouter -r 1; LD_LIBRARY_PATH=./ ./hwclismk`
    * Make sure in the hwdesc.json, the property `ProxyPortClass` is `DBusProxyPdo`
