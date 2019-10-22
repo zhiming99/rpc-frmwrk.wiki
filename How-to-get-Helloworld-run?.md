@@ -3,7 +3,7 @@
 * for IPC, type the following commands:
    * `LD_LIBRARY_PATH=./ ./hwsvrsmk`
    * `LD_LIBRARY_PATH=./ ./hwclismk` 
-   * Make sure in the hwdesc.json, the property `ProxyPortClass` is `DBusLocalPdo`
+   * Make sure in the hwdesc.json, the property `ProxyPortClass` is set to `DBusLocalPdo`
 * In case you are running without X, you need first get the dbus environment setup first. If you don't want to bother, start a terminal and run the following command:
    * `dbus-run-session bash`
    * run all the helloworld binaries from this shell or its forks.
