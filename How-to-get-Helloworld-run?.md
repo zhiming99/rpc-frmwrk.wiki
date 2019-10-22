@@ -1,4 +1,4 @@
-* Build the [`helloworld`](https://github.com/zhiming99/rpc-frmwrk/blob/master/test/helloworld) project on your Linux machine.
+* Build the [helloworld](https://github.com/zhiming99/rpc-frmwrk/blob/master/test/helloworld) project on your Linux machine.
 * Link the [driver.json](https://github.com/zhiming99/rpc-frmwrk/blob/master/ipc/driver.json) and the objects description file [hwdesc.json](https://github.com/zhiming99/rpc-frmwrk/blob/master/test/helloworld/hwdesc.json) under `test/debug`
 * for IPC, type the following commands:
    * `LD_LIBRARY_PATH=./ ./hwsvrsmk`
