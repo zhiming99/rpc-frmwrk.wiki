@@ -5,7 +5,7 @@
  3. stream over RPC: about 1700 msg/sec in async mode, and about 1000 msg/sec in sync mode.
 
 ## Memory usage: 
- Average of 10MB resident memory and 70MB virtual memory, with 7 threads ( 8MB stack per thread ). It can be configured to shrink to 4 threads when necessary.
+ Average of 10MB resident memory and 70MB virtual memory, with 7 threads ( 8MB stack per thread ). It can be configured to shrink to 3 threads when necessary.
 
 ## Tested Architecture:
 *    Intel i386, 32bit
