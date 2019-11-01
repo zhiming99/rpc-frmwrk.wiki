@@ -10,12 +10,14 @@
 ## Tested Architecture:
 *    Intel i386, 32bit
 *    Intel X86_64, 64bit
+*    ArmV7, 32bit ( Raspberry PI/2 )
 
-## Architectures to support:
-*    ArmV7, 32bit & 64bit
+## Architectures to test:
+*    AArch64, 64bit
 
+## Platforms supported:
+*    Linux
 
 ## Platforms to support:
-*    Linux
 *    Windows
 
