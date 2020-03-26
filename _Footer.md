@@ -13,7 +13,7 @@
 *    ArmV7, 32bit ( Raspberry PI/2 )
 
 ## Architectures to test:
-*    AArch64, 64bit
+*    AArch64
 
 ## Platforms supported:
 *    Linux
