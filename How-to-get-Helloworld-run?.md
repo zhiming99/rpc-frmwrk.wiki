@@ -1,3 +1,4 @@
+* For how to build the `rpc-frmwrk`, please refer to this article.
 * Build the [helloworld](https://github.com/zhiming99/rpc-frmwrk/blob/master/test/helloworld) project on your Linux machine.
 * Link the [`driver.json`](https://github.com/zhiming99/rpc-frmwrk/blob/master/ipc/driver.json) and the objects description file [`hwdesc.json`](https://github.com/zhiming99/rpc-frmwrk/blob/master/test/helloworld/hwdesc.json) under `test/debug`
 * for IPC, type the following commands:
