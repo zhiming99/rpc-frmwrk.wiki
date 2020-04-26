@@ -11,7 +11,7 @@
 * The required libraries includes:   
    `libdbus, libjsoncpp, libcppunit, liblz4, libglib2, libssl`
 
-* The libraries indirectly required:   
+* The libraries required indirectly:   
    `libsystemd, libgcrypt lzma, libgpg-error0`   
 
 * Both the binary package and dev package are required, for example, you need both `libcppunit-1.14-0_1.14.0-3_armhf.deb` and `libcppunit-dev_1.14.0-3_armhf.deb`.   
