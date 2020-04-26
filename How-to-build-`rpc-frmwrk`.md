@@ -5,7 +5,7 @@
 3. Run `./configure` to generate all the makefile's.
 4. Run `make` to start building the whole project.
 ## Building on an Raspberry PI:
-* Run `./configure --build=arm`, and other steps should be the same.
+* For the 3rd step, Run `./configure --build=arm`, and other steps should be the same.
 ## Building on an X86 host for a Raspberry PI
 * Setup a directory, say `rootfs` for all the required libraries and binaries for Raspberry PI. The best place to to find the libraries would be a `raspbian` mirror. My favorite mirror is [here](https://mirrors.tuna.tsinghua.edu.cn/raspbian/raspbian/pool/main/).
 * The required libraries includes:   
