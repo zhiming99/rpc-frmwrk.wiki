@@ -1,6 +1,6 @@
 # Build `rpc-frmwrk` for the host
 ## Building on an X86 host:
-1. Checkout the source code as `git clone https://github.com/zhiming99/rpc-frmwrk.git`.
+1. Checkout the source code from `https://github.com/zhiming99/rpc-frmwrk.git`.
 2. Change to the source directory and run `autoconf` to generate the `configure` script.
 3. Run `./configure` to generate all the makefile's.
 4. Run `make` to start building the whole project.
