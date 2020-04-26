@@ -1,0 +1,24 @@
+# Build `rpc-frmwrk` for the host
+## Building on an X86 host:
+1. Checkout the source code as `git clone https://github.com/zhiming99/rpc-frmwrk.git`.
+2. Change to the source directory and run `autoconf` to generate the `configure` script.
+3. Run `./configure` to generate all the makefile's.
+4. Run `make` to start building the whole project.
+## Building on an Raspberry PI:
+* Run `./configure --build=arm`, and other steps should be the same.
+## Building on an X86 host for a Raspberry PI
+* Setup a directory, say `rootfs` for all the required libraries and binaries for Raspberry PI. The best place to to find the libraries would be a `raspbian` mirror. My favorite mirror is [here](https://mirrors.tuna.tsinghua.edu.cn/raspbian/raspbian/pool/main/).
+* The required libraries includes:   
+   `libdbus, libjsoncpp, libcppunit, liblz4, libglib2, libssl`
+
+* The libraries indirectly required:   
+   `libsystemd, libgcrypt lzma, libgpg-error0`   
+
+* Both the binary package and dev package are required, for example, you need both `libcppunit-1.14-0_1.14.0-3_armhf.deb` and `libcppunit-dev_1.14.0-3_armhf.deb` to make through.   
+
+* Unpack the deb package with the command like the following:   
+    `dpkg --root=./rootfs -x libcppunit-1.14-0_1.14.0-3_armhf.deb ./rootfs`
+
+* Run the command `./configure --build=arm --with-root=/home/pi/raspbian/rootfs` to generate all the makefile's
+
+* When all the above are done you can proceed to start build the `rpc-frmwrk`
