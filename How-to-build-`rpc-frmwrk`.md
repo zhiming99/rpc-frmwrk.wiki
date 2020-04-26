@@ -25,3 +25,4 @@
 * Run the command `./configure --build=arm --with-root=/home/pi/raspbian/rootfs` to generate all the makefile's
 
 * When all the above are done you can proceed to start build the `rpc-frmwrk`
+* Good luck.
