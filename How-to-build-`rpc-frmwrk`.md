@@ -6,9 +6,9 @@ Before start, you need to be aware of the limitations of `rpc-frmwrk`, that is, 
 3. Run `./configure` to generate all the makefile's.
 4. Run `make` to start building the whole project.
 ## Building on an Raspberry PI:
-* For the 3rd step, Run `./configure --build=arm`, and other steps should be the same.
+* For the 3rd step, run `./configure --build=arm`, and the rest steps are the same as X86 host.
 ## Building on an X86 host for a Raspberry PI
-* Install the cross-compile tool-chain. I recommends to install a raspberry X86 VM if not yet, and it would save a lot of labor to install the cross-compile tool-chain by `apt install cross-build-essential-armhf`.
+* Install the cross-compile tool-chain. I recommends to install a raspberry X86 VM as the build host if not yet, and it would save a lot of effort to install the cross-compile tool-chain by running `apt install cross-build-essential-armhf`.
 * Setup a directory, say `rootfs` for all the required libraries and binaries for Raspberry PI. The best place to to find the libraries would be a `raspbian` mirror. My favorite mirror is [here](https://mirrors.tuna.tsinghua.edu.cn/raspbian/raspbian/pool/main/), and you can find the fastest one for yourself.
 * The required libraries includes:   
    `libdbus, libjsoncpp, libcppunit, liblz4, libglib2, libssl`
