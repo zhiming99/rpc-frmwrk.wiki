@@ -7,14 +7,14 @@
 ## Building on an Raspberry PI:
 * For the 3rd step, Run `./configure --build=arm`, and other steps should be the same.
 ## Building on an X86 host for a Raspberry PI
-* Setup a directory, say `rootfs` for all the required libraries and binaries for Raspberry PI. The best place to to find the libraries would be a `raspbian` mirror. My favorite mirror is [here](https://mirrors.tuna.tsinghua.edu.cn/raspbian/raspbian/pool/main/).
+* Setup a directory, say `rootfs` for all the required libraries and binaries for Raspberry PI. The best place to to find the libraries would be a `raspbian` mirror. My favorite mirror is [here](https://mirrors.tuna.tsinghua.edu.cn/raspbian/raspbian/pool/main/), and you can find the fastest one for yourself.
 * The required libraries includes:   
    `libdbus, libjsoncpp, libcppunit, liblz4, libglib2, libssl`
 
 * The libraries indirectly required:   
    `libsystemd, libgcrypt lzma, libgpg-error0`   
 
-* Both the binary package and dev package are required, for example, you need both `libcppunit-1.14-0_1.14.0-3_armhf.deb` and `libcppunit-dev_1.14.0-3_armhf.deb` to make through.   
+* Both the binary package and dev package are required, for example, you need both `libcppunit-1.14-0_1.14.0-3_armhf.deb` and `libcppunit-dev_1.14.0-3_armhf.deb`.   
 
 * Unpack the deb package with the command like the following:   
     `dpkg --root=./rootfs -x libcppunit-1.14-0_1.14.0-3_armhf.deb ./rootfs`
