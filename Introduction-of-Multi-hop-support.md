@@ -1,0 +1,2 @@
+## Objetct Access via Multihop routing
+Normally the proxy uses a `TCP connection` and the `DBus address(dbus destination + object path)` to access a server object. Multihop routing extends this mechanism by adding a `router path` string. The `router path` gives the routing information to the cloud of the object host servers. If the `router path` is a `/`, it would reduce to the normal object access. If the `router path` is, say, `/rasp`, the bridge will forward the request to another bridge running on another box. 
