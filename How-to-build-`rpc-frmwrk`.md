@@ -8,6 +8,8 @@ Before start, please be aware of the limitations of `rpc-frmwrk`, that is, `rpc-
 ## Building on an Raspberry PI:
 * For the 3rd step, run `./configure --build=arm`, and the rest steps are the same as X86 host.
 ## Building on an X86 host for a Raspberry PI
+The cross-compile is often a barrier for embedded developing. It is true here too. You may need to take some more time and effort to get through.
+
 * Install the cross-compile tool-chain. I recommends to install a raspberry X86 VM as the build host if not yet, and it would save a lot of effort to install the cross-compile tool-chain by running `apt install cross-build-essential-armhf`.
 * Setup a directory, say `rootfs` for all the required libraries and binaries for cross compile. The best web site would be a `raspbian` mirror where to find the libraries . My favorite mirror is [here](https://mirrors.tuna.tsinghua.edu.cn/raspbian/raspbian/pool/main/), and you can find the fastest one for yourself.
 * The required libraries includes:   
