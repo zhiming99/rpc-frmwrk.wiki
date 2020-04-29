@@ -1,4 +1,4 @@
-Before start, you need to be aware of the limitations of `rpc-frmwrk`, that is, `rpc-frmwrk` uses c++11, so only gcc 5.0 or higher can compile `rpc-frmwrk`. And please checkout if your target system support gcc 5.0 or not.
+Before start, please be aware of the limitations of `rpc-frmwrk`, that is, `rpc-frmwrk` uses c++11, so only gcc 5.0 or higher can compile `rpc-frmwrk`. There are still some embedded systems compiled with GCC 4.x. And therefore, please checkout if your target system support gcc 5.0 or not.
 
 ## Building on an X86 host:
 1. Checkout the source code from `https://github.com/zhiming99/rpc-frmwrk.git`.
