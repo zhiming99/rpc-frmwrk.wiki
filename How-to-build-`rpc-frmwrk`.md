@@ -13,7 +13,7 @@ The cross-compile is often a barrier for embedded developing. It is true here to
 * Install the cross-compile tool-chain. I recommends to install a raspberry X86 VM as the build host if not yet, and it would save a lot of effort to install the cross-compile tool-chain by running `apt install cross-build-essential-armhf`.
 * Setup a directory, say `rootfs` for all the required libraries and binaries for cross compile. The best web site would be a `raspbian` mirror where to find the libraries . My favorite mirror is [here](https://mirrors.tuna.tsinghua.edu.cn/raspbian/raspbian/pool/main/), and you can find the fastest one for yourself.
 * The required libraries includes:   
-   `libdbus, libjsoncpp, libcppunit, liblz4, libglib2, libssl`
+   `libdbus, libjsoncpp, libcppunit, liblz4, libglib2, libssl, libkrb5, libgssapi_krb5`
 
 * The libraries required indirectly:   
    `libsystemd, libgcrypt lzma, libgpg-error0`   
