@@ -2,6 +2,8 @@ Before start, please be aware of the limitations of `rpc-frmwrk`, that is, `rpc-
 ## Prepare the building environment
 1. automake tools to install on a typical clean Ubuntu desktop, including `autoconf, shtool, libtool-bin, automake`
 2. GCC, including `gcc and g++`
+3. For Python support, On Ubuntu, `sip5-tools` are needed to install. While on Fedora, you can `pip sip` to install the sip package. And `numpy` is also needed, which should be installed via `pip`.
+
 ## Building on an X86 host:
 1. Checkout the source code from `https://github.com/zhiming99/rpc-frmwrk.git`.
 2. Change to the source directory 
