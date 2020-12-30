@@ -1,8 +1,13 @@
 Before start, please be aware of the limitations of `rpc-frmwrk`, that is, `rpc-frmwrk` uses c++11, so only gcc 5.0 or higher can compile `rpc-frmwrk`. There are still some embedded systems compiled with GCC 4.x. And therefore, please checkout if your target system support gcc 5.0 or not.
-
+## Prepare the building environment
+1. automake tools to install on a typical clean Ubuntu desktop, including `autoconf, shtool, libtool-bin, automake`
+2. GCC, including `gcc and g++`
 ## Building on an X86 host:
 1. Checkout the source code from `https://github.com/zhiming99/rpc-frmwrk.git`.
-2. Change to the source directory and run `autoconf` to generate the `configure` script.
+2. Change to the source directory 
+ * Run `libtoolize` to prepare a package to use libtool, 
+ * `automake` to generate the master `Makefile.in` 
+ * `autoconf` to generate the `configure` script.
 3. Run `./configure` to generate all the makefile's.
 4. Run `make` to start building the whole project.
 ## Building on an Raspberry PI:
@@ -13,7 +18,7 @@ The cross-compile is often a barrier for embedded developing. It is true here to
 * Install the cross-compile tool-chain. I recommends to install a raspberry X86 VM as the build host if not yet, and it would save a lot of effort to install the cross-compile tool-chain by running `apt install cross-build-essential-armhf`.
 * Setup a directory, say `rootfs` for all the required libraries and binaries for cross compile. The best web site would be a `raspbian` mirror where to find the libraries . My favorite mirror is [here](https://mirrors.tuna.tsinghua.edu.cn/raspbian/raspbian/pool/main/), and you can find the fastest one for yourself.
 * The required libraries includes:   
-   `libdbus, libjsoncpp, libcppunit, liblz4, libglib2, libssl, libkrb5, libgssapi_krb5`
+   `libdbus, libjsoncpp, libcppunit, liblz4, libssl, libkrb5, libgssapi_krb5`
 
 * The libraries required indirectly:   
    `libsystemd, libgcrypt lzma, libgpg-error0`   
