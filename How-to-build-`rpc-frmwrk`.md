@@ -5,9 +5,9 @@ Before start, please be aware of the limitations of `rpc-frmwrk`, that is, `rpc-
 ## Building on an X86 host:
 1. Checkout the source code from `https://github.com/zhiming99/rpc-frmwrk.git`.
 2. Change to the source directory 
- * Run `libtoolize` to prepare a package to use libtool, 
- * `automake` to generate the master `Makefile.in` 
- * `autoconf` to generate the `configure` script.
+    * Run `libtoolize` to prepare a package to use libtool, 
+    * `automake` to generate the master `Makefile.in` 
+    * `autoconf` to generate the `configure` script.
 3. Run `./configure` to generate all the makefile's.
 4. Run `make` to start building the whole project.
 ## Building on an Raspberry PI:
