@@ -10,7 +10,7 @@ Before start, please be aware of the limitations of `rpc-frmwrk`, that is, `rpc-
     * Run `libtoolize` to prepare a package to use libtool, 
     * Run `automake` to generate the master `Makefile.in` 
     * Run `autoconf` to generate the `configure` script.
-3. Run `./configure` to generate all the makefile's.
+3. Run `./configure` to generate all the makefile's. Be careful to figure out the correct `--build=` and `--host=` for cross-compile or your distribution support multiarch build. Probably it takes you some time to find the right `target triplet`.
 4. Run `make` to start building the whole project.
 ## Building on an Raspberry PI:
 * For the 3rd step, run `./configure --build=arm`, and the rest steps are the same as X86 host.
