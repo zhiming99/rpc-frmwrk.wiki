@@ -12,6 +12,8 @@ Before start, please be aware of the limitations of `rpc-frmwrk`, that is, `rpc-
     * Run `autoconf` to generate the `configure` script.
 3. Run `./configure` to generate all the makefile's. Be careful to figure out the correct `--build=` and `--host=` for cross-compile, or if your linux distribution supports multiarch build. Probably it will take you some time to find the right `target triplet`.
 4. Run `make` to start building the whole project.
+5. Run `make install` to install to the target system.
+6. Run `make dist` to generate a distributable package.
 ## Building on an Raspberry PI:
 * For the 3rd step, run `./configure --build=arm`, and the rest steps are the same as X86 host.
 ## Building on an X86 host for a Raspberry PI
