@@ -9,6 +9,7 @@ Before start, please be aware of the limitations of `rpc-frmwrk`, that is, `rpc-
 2. Change to the source directory 
     * Run `libtoolize` to prepare a package to use libtool, 
     * Run `automake --add-missing` to generate the master `Makefile.in` and some other stuffs.
+    * Run `autoheader` to generate the `config.h.in`.
     * Run `autoconf` to generate the `configure` script.
 3. Run `./configure` to generate all the makefile's. Be careful to figure out the correct `--build=` and `--host=` for cross-compile, or if your linux distribution supports multiarch build. Probably it will take you some time to find the right `target triplet`.
 4. Run `make` to start building the whole project.
