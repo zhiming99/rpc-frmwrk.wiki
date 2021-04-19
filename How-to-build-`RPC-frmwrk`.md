@@ -3,7 +3,7 @@ Before start, please be aware of the limitations of `rpc-frmwrk`, that is, `rpc-
 1. automake tools to install on a typical clean Ubuntu desktop, including `autoconf, shtool, libtool, automake`
 2. C/C++ related tools, including `gcc, g++, bison, flex`
 3. For Python support, On Ubuntu, `sip5-tools` are needed to install. While on Fedora, it is `sip5`. And `numpy` is also needed, which can be installed via `pip`.
-4. Install development packages. On a `Fedora-33 platform`, for example, `dnf install jsoncpp-devel dbus-devel lz4-devel cppunit-devel openssl-devel krb5-devel krb5-libs`
+4. Install development packages. On a `Fedora-33 platform`, for example, `dnf install jsoncpp-devel dbus-devel lz4-devel cppunit-devel openssl-devel krb5-devel krb5-libs python3-devel`
 5. Of course, don't forget to install `git` to pull the source from Github.
 
 ## Building on an X86 host:
