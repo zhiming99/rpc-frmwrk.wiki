@@ -1,8 +1,8 @@
 Before start, please be aware of the limitations of `rpc-frmwrk`, that is, `rpc-frmwrk` uses c++11, so only gcc 5.0 or higher can compile `rpc-frmwrk`. There are still some embedded systems compiled with GCC 4.x. And therefore, please checkout if your target system support gcc 5.0 or not.
 ## Prepare the building environment
 1. automake tools to install on a typical clean Ubuntu desktop, including `autoconf, shtool, libtool, automake`
-2. GCC, including `gcc and g++`
-3. For Python support, On Ubuntu, `sip5-tools` are needed to install. While on Fedora, you can `dnf install sip5` to install the sip package. And `numpy` is also needed, which should be installed via `pip`.
+2. C/C++ related tools, including `gcc, g++, bison, flex`
+3. For Python support, On Ubuntu, `sip5-tools` are needed to install. While on Fedora, it is `sip5`. And `numpy` is also needed, which can be installed via `pip`.
 4. Install development packages. On a `Fedora-33 platform`, for example, `dnf install jsoncpp-devel dbus-devel lz4-devel cppunit-devel openssl-devel krb5-devel krb5-libs`
 5. Of course, don't forget to install `git` to pull the source from Github.
 
@@ -11,7 +11,7 @@ Before start, please be aware of the limitations of `rpc-frmwrk`, that is, `rpc-
 2. Change to the source directory 
     * Run `libtoolize` to prepare a package to use libtool, 
     * Run `automake --add-missing` to generate the master `Makefile.in` and some other stuffs.
-    * Run `autoheader` to generate the `config.h.in`.
+    * Run `autoreconf` to generate the `config.h.in`.
     * Run `autoconf` to generate the `configure` script.
 3. Run `./configure` to generate all the makefile's. Be careful to figure out the correct `--build=` and `--host=` for cross-compile, or if your linux distribution supports multiarch build. Probably it will take you some time to find the right `target triplet`.
 4. Run `make` to start building the whole project.
