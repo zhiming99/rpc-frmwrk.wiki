@@ -1,5 +1,5 @@
 * For how to build the `rpc-frmwrk`, please refer to this [article](https://github.com/zhiming99/rpc-frmwrk/wiki/How-to-build-%60rpc-frmwrk%60).
-* After a successful installation, under directory /user/local for example, you need to config the `rpcrouter` by typing `sudo python /usr/local/bin/rpcf/rpcfg.py`. It will set the correct network address and other information for the servers and the clients.
+* After a successful installation, under directory `/user/local` for example, you need to config the `rpcrouter` by typing `sudo python /usr/local/bin/rpcf/rpcfg.py`. It will set the correct network address and other information for the servers and the clients.
 * In case you are running without X, you need first get the dbus environment setup first. The quickest way is to start a terminal and run the following command:
    * `dbus-run-session bash`
    * run all the helloworld binaries from this shell or its forks.
