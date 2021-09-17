@@ -1,3 +1,4 @@
+* For impatient people who want a quick start, please check this [link](https://github.com/zhiming99/rpc-frmwrk/tree/master/tools#quick-start-with-dockerfile).
 * For how to build the `rpc-frmwrk`, please refer to this [article](https://github.com/zhiming99/rpc-frmwrk/wiki/How-to-build-%60rpc-frmwrk%60).
 * After a successful installation, under directory `/user/local` for example, you need to config the `rpcrouter` by typing `sudo python /usr/local/bin/rpcf/rpcfg.py`. It will set the correct network address and other information for the servers and the clients. The detailed information about this tool can be found [here](https://github.com/zhiming99/rpc-frmwrk/tree/master/tools/README.md). Note that, if you run rpcfg.py from the source tree, it will update the configuration files on the source tree instead. And another `make install` will install the updated configuration files to the system.
 * Now we are ready to get the whole things to run:
