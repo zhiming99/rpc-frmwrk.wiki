@@ -1,4 +1,4 @@
-Before start, please be aware of the limitations of `rpc-frmwrk`, that is, `rpc-frmwrk` uses c++11, so only gcc 5.0 or higher can compile `rpc-frmwrk`. There are still some embedded systems compiled with GCC 4.x. And therefore, please checkout if your target system support gcc 5.0 or not. For `docker` users and impatient users, [here](https://github.com/zhiming99/rpc-frmwrk/tree/master/tools#quick-start-with-dockerfile) is an approach for quick start.
+For `docker` users and impatient users, [here](https://github.com/zhiming99/rpc-frmwrk/tree/master/tools#quick-start-with-dockerfile) is an alternative approach for quick start.
 
 ## Prepare the building environment
 1. automake tools to install on a typical clean Ubuntu desktop, including `autoconf, shtool, libtool, automake`
