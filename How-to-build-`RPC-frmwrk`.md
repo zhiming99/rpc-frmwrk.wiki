@@ -19,25 +19,10 @@ For `docker` users and impatient users, [here](https://github.com/zhiming99/rpc-
 5. Run `make install` to install to the target system.
 6. Run `make dist` to generate a distributable package.
 ## Building on an Raspberry PI:
-* For the 3rd step, run `./configure --build=arm`, and the rest steps are the same as X86 host.
+* Similiar to X86 build.
 ## Building on an X86 host for a Raspberry PI
 The cross-compile is often a barrier for embedded developing. It is true here too. You may need to take some more time and effort to get through.
-
-* Install the cross-compile tool-chain. I recommends to install a raspberry X86 VM as the build host if not yet, and it would save a lot of effort to install the cross-compile tool-chain by running `apt install cross-build-essential-armhf`.
-* Setup a directory, say `rootfs` for all the required libraries and binaries for cross compile. The best web site would be a `raspbian` mirror where to find the libraries . My favorite mirror is [here](https://mirrors.tuna.tsinghua.edu.cn/raspbian/raspbian/pool/main/), and you can find the fastest one for yourself.
-* The required libraries includes:   
-   `libdbus, libjsoncpp, libcppunit, liblz4, libssl, libkrb5, libgssapi_krb5`
-
-* The libraries required indirectly:   
-   `libsystemd, libgcrypt lzma, libgpg-error0`   
-
-* Both the binary package and dev package are required, for example, you need both `libcppunit-1.14-0_1.14.0-3_armhf.deb` and `libcppunit-dev_1.14.0-3_armhf.deb`.   
-
-* Unpack the deb package with the command like the following:   
-    `dpkg --root=./rootfs -x libcppunit-1.14-0_1.14.0-3_armhf.deb ./rootfs`
-
-* Run the command `./configure --build=arm --with-root=/home/pi/raspbian/rootfs` to generate all the makefile's
-
-* When all the above are done you can proceed to build the `rpc-frmwrk`
-
+* First all, you want to make the build on a Debian/Ubuntu system, since Raspberry PI runs debian-like os.
+* Setup the toolchain with the `Multiarch` support from the building debian system can save some efforts.
+* Till now, I am still struggling about the cross-compile, and there is no satisfactory solution yet. The barrier for me is that the Virtualbox running a Raspbian always hangs after some extensive I/O operations, and the host system's package version could be too old that host system's Multiarch support repository cannot provide.
 * Good luck.
