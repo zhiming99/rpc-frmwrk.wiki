@@ -17,7 +17,9 @@ For `docker` users and impatient users, [here](https://github.com/zhiming99/rpc-
 3. Run `bash cfgsel d` or `bash cfgsel r` to generate all makefiles. [`cfgsel`](https://github.com/zhiming99/rpc-frmwrk/blob/master/cfgsel) is a wrapper script of the well-know script `configure`, with some necessary building options.
 4. Run `make` to start building the whole project.
 5. Run `make install` to install to the target system.
-6. Run `make dist` to generate a distributable package.
+6. Run `make deb` to build a debian package, for debian-like systems.
+6. Run `make rpm` to build a rpm package, for fedora systems.
+
 ## Building on an Raspberry PI:
 * Similiar to X86 build.
 ## Building on an X86 host for a Raspberry PI
