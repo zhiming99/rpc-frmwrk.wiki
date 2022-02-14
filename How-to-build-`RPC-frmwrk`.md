@@ -15,8 +15,7 @@ For `docker` users and impatient users, [here](https://github.com/zhiming99/rpc-
     * Run `autoreconf` to generate the `config.h.in`.
     * Run `autoconf` to generate the `configure` script.
 3. Run `bash cfgsel d` or `bash cfgsel r` to generate all makefiles. [`cfgsel`](https://github.com/zhiming99/rpc-frmwrk/blob/master/cfgsel) is a wrapper script of the well-know script `configure`, with some necessary building options.
-4. Run `make` to start building the whole project.
-5. Run `make install` to install to the target system.
+4. Run `make && make install` to build the whole project, and perform local installation.
 6. Run `make deb` to build a debian package, for debian-like systems.
 6. Run `make rpm` to build a rpm package, for fedora systems.
 
