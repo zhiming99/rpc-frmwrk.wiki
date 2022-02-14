@@ -6,18 +6,17 @@ For `docker` users and impatient users, [here](https://github.com/zhiming99/rpc-
 3. For Python support, On Ubuntu, `sip5-tools` are needed to install. While on Fedora, it is `sip5`. And `numpy` is also needed, which can be installed via `pip`.
 4. Install development packages. On a `Fedora-33 platform`, for example, `dnf install jsoncpp-devel dbus-devel lz4-devel cppunit-devel openssl-devel krb5-devel krb5-libs python3-devel`. You can always rely on [Ubuntu Packages](https://github.com/zhiming99/rpc-frmwrk/blob/master/bldpkg/control.in) to get the complete set of development packages required for building `rpc-frmwrk` on Ubuntu or Debian systems. Or [Fedora Packages](https://github.com/zhiming99/rpc-frmwrk/blob/master/bldpkg/rpcf.spec.in) for Fedora and CentOS systems.
 5. Of course, don't forget to install `git` to pull the source from Github.
-
-## Building on an X86 host:
-1. Checkout the source code from `https://github.com/zhiming99/rpc-frmwrk.git`.
-2. Change to the source directory 
+6. Checkout the source code from `https://github.com/zhiming99/rpc-frmwrk.git`.
+7. Setup the building tools in the source root directory.
     * Run `libtoolize` to prepare a package to use libtool, 
     * Run `automake --add-missing` to generate the master `Makefile.in` and some other stuffs.
     * Run `autoreconf` to generate the `config.h.in`.
     * Run `autoconf` to generate the `configure` script.
-3. Run `bash cfgsel d` or `bash cfgsel r` to generate all makefiles. [`cfgsel`](https://github.com/zhiming99/rpc-frmwrk/blob/master/cfgsel) is a wrapper script of the well-know script `configure`, with some necessary building options.
-4. Run `make && make install` to build the whole project, and perform local installation.
-6. Run `make deb` to build a debian package, for debian-like systems.
-6. Run `make rpm` to build a rpm package, for fedora systems.
+## Building on an X86 host:
+1. Run `bash cfgsel d` or `bash cfgsel r` to generate all makefiles. [`cfgsel`](https://github.com/zhiming99/rpc-frmwrk/blob/master/cfgsel) is a wrapper script of the well-know script `configure`, with some necessary building options.
+2. Run `make && make install` to build the whole project, and perform local installation.
+3. Run `make deb` to build a debian package, for debian-like systems.
+4. Run `make rpm` to build a rpm package, for fedora systems.
 
 ## Building on an Raspberry PI:
 * Similiar to X86 build.
