@@ -1,10 +1,11 @@
 For `docker` users and impatient users, [here](https://github.com/zhiming99/rpc-frmwrk/tree/master/tools#quick-start-with-dockerfile) is an alternative approach for quick start.
 
 ## Prepare the building environment
-1. automake tools to install on a typical clean Ubuntu desktop, including `autoconf, shtool, libtool, automake`
-2. C/C++ related tools, including `gcc, g++, bison, flex`
-3. For Python support, On Ubuntu, `sip5-tools` are needed to install. While on Fedora, it is `sip5`. And `numpy` is also needed, which can be installed via `pip`.
-4. Install development packages. On a `Fedora-33 platform`, for example, `dnf install jsoncpp-devel dbus-devel lz4-devel cppunit-devel openssl-devel krb5-devel krb5-libs python3-devel`. You can always rely on [Ubuntu Packages](https://github.com/zhiming99/rpc-frmwrk/blob/master/bldpkg/control.in) to get the complete set of development packages required for building `rpc-frmwrk` on Ubuntu or Debian systems. Or [Fedora Packages](https://github.com/zhiming99/rpc-frmwrk/blob/master/bldpkg/rpcf.spec.in) for Fedora and CentOS systems.
+1. Install the `automake` tools on a typical clean Ubuntu desktop box, including `autoconf, shtool, libtool, automake`
+2. Install C/C++ related tools, including `gcc, g++, bison, flex`
+3. For Python support, On Ubuntu for example, `python3-devel` and `sip5-tools` are required to install. And `pip`, `numpy` and `wheel` are needed as well.
+4. For Java support, you need make sure openjdk-8 or higher installed.
+4. Install other development packages. On a `Fedora-33 platform`, for example, `dnf install jsoncpp-devel dbus-devel lz4-devel cppunit-devel openssl-devel krb5-devel krb5-libs`. You can always rely on [Ubuntu Packages](https://github.com/zhiming99/rpc-frmwrk/blob/master/bldpkg/control.in) to get the complete set of development packages required for building `rpc-frmwrk` on Ubuntu or Debian systems. Or [Fedora Packages](https://github.com/zhiming99/rpc-frmwrk/blob/master/bldpkg/rpcf.spec.in) for Fedora and CentOS systems.
 5. Of course, don't forget to install `git` to pull the source from Github.
 6. Checkout the source code from `https://github.com/zhiming99/rpc-frmwrk.git`.
 7. Setup the building tools in the source root directory.
