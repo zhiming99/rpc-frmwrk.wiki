@@ -14,7 +14,7 @@ For `docker` users and impatient users, [here](https://github.com/zhiming99/rpc-
     * Run `automake --add-missing` to generate the master `Makefile.in` and some other stuffs.
     * Run `autoreconf` to generate the `config.h.in`.
     * Run `autoconf` to generate the `configure` script.
-3. Run `./configure` to generate all the makefile's. Be careful to figure out the correct `--build=` and `--host=` for cross-compile, or if your linux distribution supports multiarch build. Probably it will take you some time to find the right `target triplet`.
+3. Run `bash cfgsel d` or `bash cfgsel r` to generate all the makefile's. Be careful to figure out the correct `--build=` and `--host=` for cross-compile, or if your linux distribution supports multiarch build. Probably it will take you some time to find the right `target triplet`.
 4. Run `make` to start building the whole project.
 5. Run `make install` to install to the target system.
 6. Run `make dist` to generate a distributable package.
