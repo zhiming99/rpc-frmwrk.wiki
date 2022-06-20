@@ -6,8 +6,9 @@
    * And start another term and type `/usr/local/bin/rpcf/hwsvrsmk`
    * On the client host, start the daemon by running `rpcrouter -r 1`
    * And start another term and type `/usr/local/bin/rpcf/hwclismk`
-* In case you are running without X, you want to first get the dbus environment setup first. The quickest way is to start a terminal and run the following command:
-   * `dbus-run-session bash`
+* In case you are running without X, you want to first make sure the dbus environment already setup. The quickest way is to start a terminal and run the following command:
+   * `dbus-run-session bash`. 
    * and make sure to run all the `rpc-frmwrk` binaries from this shell or its forks.
    * if your dbus version is old, you may need to set the environment manually following [this artical](https://www.cnblogs.com/chutianyao/p/3770627.html)
+   * Nowadays, Ubuntu `jammy` and Fedora 36 have dbus daemon running at startup, and therefore you can omit the above dbus issue.
 
