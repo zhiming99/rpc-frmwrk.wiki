@@ -25,5 +25,5 @@ For `docker` users and impatient users, [here](https://github.com/zhiming99/rpc-
 The cross-compile is often a barrier for embedded developing. It is true here too. You may need to take some more time and effort to get through.
 * First all, you want to make the build on a Debian/Ubuntu system, since Raspberry PI runs debian-like os.
 * Setup the toolchain with the `Multiarch` support from the building debian system can save some efforts.
-* Till now, I am still struggling about the cross-compile, and there is no satisfactory solution yet. The barrier for me is that the Virtualbox running a Raspbian always hangs after some extensive I/O operations, and the host system's package version could be too old that host system's Multiarch support repository cannot provide.
+* Download the required deb packages with `apt`.
 * Good luck.
