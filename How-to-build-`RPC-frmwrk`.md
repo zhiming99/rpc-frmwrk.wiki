@@ -5,7 +5,7 @@ For `docker` users and impatient users, [here](https://github.com/zhiming99/rpc-
 2. Install C/C++ related tools, including `gcc, g++, bison, flex`
 3. For Python support, On Ubuntu for example, `python3-devel` and `sip5-tools` are required to install. And `pip`, `numpy` and `wheel` are needed as well.
 4. For Java support, you need make sure `openjdk-8` or higher installed, and `swig` as well.
-4. Install other development packages. On a `Fedora-33 platform`, for example, `dnf install jsoncpp-devel dbus-devel lz4-devel cppunit-devel openssl-devel krb5-devel krb5-libs`. You can always rely on [Ubuntu Packages](https://github.com/zhiming99/rpc-frmwrk/blob/master/bldpkg/control.in) to get the complete set of development packages required for building `rpc-frmwrk` on Ubuntu or Debian systems. Or [Fedora Packages](https://github.com/zhiming99/rpc-frmwrk/blob/master/bldpkg/rpcf.spec.in) for Fedora and CentOS systems.
+4. Install other development packages. On a `Fedora-33 platform`, for example, `dnf install jsoncpp-devel dbus-devel lz4-devel cppunit-devel openssl-devel krb5-devel krb5-libs`. You can always rely on packages listed in [Dockerfile](https://github.com/zhiming99/rpc-frmwrk/blob/master/tools/Dockerfile) to get a complete set of debian packages required for building `rpc-frmwrk` on Debian-like systems. Or [Fedora Packages](https://github.com/zhiming99/rpc-frmwrk/blob/master/bldpkg/rpcf.spec.in) for Fedora and CentOS systems.
 5. Of course, don't forget to install `git` to pull the source from Github.
 6. Checkout the source code from `https://github.com/zhiming99/rpc-frmwrk.git`.
 7. Setup the building tools in the source root directory.
