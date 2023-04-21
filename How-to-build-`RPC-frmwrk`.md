@@ -14,7 +14,7 @@ For `docker` users and impatient users, [here](https://github.com/zhiming99/rpc-
     * Run `autoreconf` to generate the `config.h.in`.
     * Run `autoconf` to generate the `configure` script.
 ## Building on an X86 host:
-1. Run `bash cfgsel d` or `bash cfgsel r` to generate all makefiles. [`cfgsel`](https://github.com/zhiming99/rpc-frmwrk/blob/master/cfgsel) is a wrapper script of the well-know script `configure`, with some necessary building options.
+1. Run `bash cfgsel r` or `bash cfgsel d` to generate makefiles for release/debug build. [`cfgsel`](https://github.com/zhiming99/rpc-frmwrk/blob/master/cfgsel) is a wrapper script of the well-know script `configure`, with some necessary building options.
 2. Run `make && make install` to build the whole project, and perform local installation.
 3. Run `make deb` to build a debian package, for debian-like systems.
 4. Run `make rpm` to build a rpm package, for fedora systems.
@@ -26,4 +26,3 @@ The cross-compile is often a barrier for embedded developing. It is true here to
 * First all, you want to make the build on a Debian/Ubuntu system, since Raspberry PI runs debian-like os.
 * Setup the toolchain with the `Multiarch` support from the building debian system can save some efforts.
 * Download the required deb packages with `apt`.
-* Good luck.
