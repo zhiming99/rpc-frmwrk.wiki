@@ -15,10 +15,11 @@ For `docker` users and impatient users, [here](https://github.com/zhiming99/rpc-
     * Run `autoreconf` to generate the `config.h.in`.
     * Run `autoconf` to generate the `configure` script.
 ## Building on an X86 host:
-1. Run `bash cfgsel r` or `bash cfgsel d` to generate makefiles for release/debug build. [`cfgsel`](https://github.com/zhiming99/rpc-frmwrk/blob/master/cfgsel) is a wrapper script of the well-know script `configure`, with some necessary building options.
-2. Run `make && make install` to build the whole project, and perform local installation.
-3. Run `make deb` to build a debian package, for debian-like systems.
-4. Run `make rpm` to build a rpm package, for fedora systems.
+1. Run `bash cfgsel -r` or `bash cfgsel -d` to generate makefiles for release/debug build. [`cfgsel`](https://github.com/zhiming99/rpc-frmwrk/blob/master/cfgsel) is a wrapper script of the well-know script `configure`, with some necessary building options.
+2. Some of the features can be disabled if necessary on the target platform, including `gmssl`, `openssl`, `fuse3`, `auth`, `python`, `java`, and `testcases`. And you can append options to `cfgsel -[rd]` like `--disable-xxx` to disable each of the above features.
+3. Run `make && make install` to build the whole project, and perform local installation.
+4. Run `make deb` to build a debian package, for debian-like systems.
+5. Run `make rpm` to build a rpm package, for fedora systems.
 
 ## Building on an Raspberry PI:
 * Similiar to X86 build.
