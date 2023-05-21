@@ -10,5 +10,5 @@
    * `dbus-run-session bash`. 
    * and make sure to run all the `rpc-frmwrk` binaries from this shell or its forks.
    * if your dbus version is old, you may need to set the environment manually following [this artical](https://www.cnblogs.com/chutianyao/p/3770627.html)
-   * Nowadays, Ubuntu `jammy` and Fedora 36 have dbus daemon running at startup, and therefore you can omit the above dbus issue.
+   * Nowadays, Ubuntu `jammy` and Fedora 36 have dbus daemon running at startup, and therefore you can omit the above steps to setup dbus environment.
 
