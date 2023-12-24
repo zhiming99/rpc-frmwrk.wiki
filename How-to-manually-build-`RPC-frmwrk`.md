@@ -1,6 +1,10 @@
 For `docker` users and impatient users, [here](https://github.com/zhiming99/rpc-frmwrk/tree/master/tools#quick-start-with-dockerfile) is an alternative approach for quick start.
+## Quick Build for Debian, Ubuntu or Fedora systems
+1. Download the three files [buildall-deb.sh](https://github.com/zhiming99/rpc-frmwrk/blob/2e4b3bd30e915611cd87ea257bbcba1dba2684b9/tools/buildall-deb.sh), [buildall-fed.sh](https://github.com/zhiming99/rpc-frmwrk/blob/2e4b3bd30e915611cd87ea257bbcba1dba2684b9/tools/buildall-fed.sh), and [makerpcf.sh](https://github.com/zhiming99/rpc-frmwrk/blob/2e4b3bd30e915611cd87ea257bbcba1dba2684b9/tools/makerpcf.sh) to the same directory.
+2. Run `bash buildall-deb.sh` for Debian or Ubuntu systems, or Run `bash buildall-fed.sh` for Fedora systems.
 
-## Prepare the building environment
+## Hardcore building `rpc-frmwrk`
+### Prepare the building environment
 1. Install the `automake` tools on a typical clean Ubuntu desktop box, including `autoconf, shtool, libtool, automake`
 2. Install C/C++ related tools, including `gcc, g++, bison, flex`
 3. For Python support, On Ubuntu for example, `python3-devel` and `sip5-tools` are required to install. And `pip`, `numpy` and `wheel` are needed as well.
@@ -14,17 +18,12 @@ For `docker` users and impatient users, [here](https://github.com/zhiming99/rpc-
     * Run `automake --add-missing` to generate the master `Makefile.in` and some other stuffs.
     * Run `autoreconf` to generate the `config.h.in`.
     * Run `autoconf` to generate the `configure` script.
-## Building on an X86 host:
+### Building on an X86 host:
 1. Run `bash cfgsel -r` or `bash cfgsel -d` to generate makefiles for release/debug build. [`cfgsel`](https://github.com/zhiming99/rpc-frmwrk/blob/master/cfgsel) is a wrapper script of the well-know script `configure`, with some necessary building options.
 2. Some of the features can be disabled if necessary on the target platform, including `gmssl`, `openssl`, `fuse3`, `auth`, `python`, `java`, and `testcases`. And you can append options to `cfgsel -[rd]` like `--disable-xxx` to disable each of the above features.
 3. Run `make && make install` to build the whole project, and perform local installation.
 4. Run `make deb` to build a debian package, for debian-like systems.
 5. Run `make rpm` to build a rpm package, for fedora systems.
 
-## Building on an Raspberry PI:
+### Building on an Raspberry PI:
 * Similiar to X86 build.
-## Building on an X86 host for a Raspberry PI
-The cross-compile is often a barrier for embedded developing. It is true here too. You may need to take some more time and effort to get through.
-* First all, you want to make the build on a Debian/Ubuntu system, since Raspberry PI runs debian-like os.
-* Setup the toolchain with the `Multiarch` support from the building debian system can save some efforts.
-* Download the required deb packages with `apt`.
