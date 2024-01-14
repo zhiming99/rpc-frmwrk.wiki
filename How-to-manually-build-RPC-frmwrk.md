@@ -1,6 +1,6 @@
 For `docker` users and impatient users, [here](https://github.com/zhiming99/rpc-frmwrk/tree/master/tools#quick-start-with-dockerfile) is an alternative approach for quick start.
 ## Quick Build for Debian, Ubuntu or Fedora systems
-1. Download the three files [buildall-deb.sh](https://github.com/zhiming99/rpc-frmwrk/blob/2e4b3bd30e915611cd87ea257bbcba1dba2684b9/tools/buildall-deb.sh), [buildall-fed.sh](https://github.com/zhiming99/rpc-frmwrk/blob/2e4b3bd30e915611cd87ea257bbcba1dba2684b9/tools/buildall-fed.sh), and [makerpcf.sh](https://github.com/zhiming99/rpc-frmwrk/blob/2e4b3bd30e915611cd87ea257bbcba1dba2684b9/tools/makerpcf.sh) to the same directory.
+1. Download the three files [buildall-deb.sh](https://github.com/zhiming99/rpc-frmwrk/blob/master/tools/buildall-deb.sh), [buildall-fed.sh](https://github.com/zhiming99/rpc-frmwrk/blob/master/tools/buildall-fed.sh), and [makerpcf.sh](https://github.com/zhiming99/rpc-frmwrk/blob/master/tools/makerpcf.sh) to the same directory.
 2. Run `bash buildall-deb.sh` for Debian or Ubuntu systems, or Run `bash buildall-fed.sh` for Fedora systems.
 
 ## Hardcore building `rpc-frmwrk`
