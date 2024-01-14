@@ -11,7 +11,7 @@ For `docker` users and impatient users, [here](https://github.com/zhiming99/rpc-
 4. For Java support, you need make sure `openjdk-8` or higher installed, and `swig` as well.
 4. Install other development packages. On a `Fedora-33 platform`, for example, `dnf install jsoncpp-devel dbus-devel lz4-devel cppunit-devel openssl-devel krb5-devel krb5-libs`. You can always rely on packages listed in [Dockerfile](https://github.com/zhiming99/rpc-frmwrk/blob/master/tools/Dockerfile) to get a complete set of debian packages required for building `rpc-frmwrk` on Debian-like systems. Or [Fedora Packages](https://github.com/zhiming99/rpc-frmwrk/blob/master/bldpkg/rpcf.spec.in) for Fedora and CentOS systems.
 5. Of course, don't forget to install `git` to pull the source from Github.
-6. Clone GmSSL from `https://github.com/zhiming99/GmSSL.git` and build it following [its document](https://github.com/zhiming99/GmSSL/blob/master/README.md).
+6. Clone GmSSL from `https://github.com/zhiming99/GmSSL.git` and build it following the [README](https://github.com/zhiming99/GmSSL/blob/master/README.md).
 7. Clone the source code from `https://github.com/zhiming99/rpc-frmwrk.git`.
 8. Setup the building tools in the source root directory.
     * Run `libtoolize` to prepare a package to use libtool, 
