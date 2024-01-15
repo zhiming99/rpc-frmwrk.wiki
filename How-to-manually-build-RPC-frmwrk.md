@@ -24,6 +24,7 @@ For `docker` users and impatient users, [here](https://github.com/zhiming99/rpc-
 3. Run `make && make install` to build the whole project, and perform local installation.
 4. Run `make deb` to build a debian package, for debian-like systems.
 5. Run `make rpm` to build a rpm package, for fedora systems.
+6. If your machine is powerful enough, append `-j n`(n is number of parallel tasks) to `make` command to boost the building speed.
 
 ### Building on an Raspberry PI:
 * Similiar to X86 build.
