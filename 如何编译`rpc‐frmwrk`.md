@@ -5,15 +5,15 @@
 
 ## 硬核编译`rpc-frmwrk`的方法
 ### 搭建编译环境
-1. Install the `automake` tools on a typical clean Ubuntu desktop box, including `autoconf, shtool, libtool, automake`
-2. Install C/C++ related tools, including `gcc, g++, bison, flex`
-3. For Python support, On Ubuntu for example, `python3-devel` and `sip5-tools` are required to install. And `pip`, `numpy` and `wheel` are needed as well.
-4. For Java support, you need make sure `openjdk-8` or higher installed, and `swig` as well.
-4. Install other development packages. On a `Fedora-33 platform`, for example, `dnf install jsoncpp-devel dbus-devel lz4-devel cppunit-devel openssl-devel krb5-devel krb5-libs`. You can always rely on packages listed in [Dockerfile](https://github.com/zhiming99/rpc-frmwrk/blob/master/tools/Dockerfile) to get a complete set of debian packages required for building `rpc-frmwrk` on Debian-like systems. Or [Fedora Packages](https://github.com/zhiming99/rpc-frmwrk/blob/master/bldpkg/rpcf.spec.in) for Fedora and CentOS systems.
-5. Of course, don't forget to install `git` to pull the source from Github.
-6. Clone GmSSL from `https://github.com/zhiming99/GmSSL.git` and build it following the [README](https://github.com/zhiming99/GmSSL/blob/master/README.md).
-7. Clone the source code from `https://github.com/zhiming99/rpc-frmwrk.git`.
-8. Setup the building tools in the source root directory.
+1. 安装`automake`工具。具体到ubuntu系统, 工具软件包有`autoconf, shtool, libtool, automake`等， fedora系统上，软件包的名字相同。
+2. 安装各种编译器，如`gcc, g++, bison, flex`
+3. 支持Python用到的软件包, ubuntu上是`python3-dev`和`sip-dev`，fedora上，名字略有不同，`python3-devel`和`sip`。还包括`pip`, `numpy` `wheel`这几个重要的python包.
+4. 支持Java用到的软件包, 有`openjdk-8`，`swig`和命令行工具`libcommons-cli-java`
+5. 支持JS用到的软件包有`npm`.
+6. 安装其他开发工具包. 你可以上边提到的`buildall-deb.sh`或者`buildall-fed.sh`文件中获得完整的安装包列表。
+7. 从`https://github.com/zhiming99/GmSSL.git`下载GMSSL并按照[说明书](https://github.com/zhiming99/GmSSL/blob/master/README.md)，编译安装GMSSL.
+8. 从`https://github.com/zhiming99/rpc-frmwrk.git`下载`rpc-frmwrk`的代码树。
+9. Setup the building tools in the source root directory.
     * Run `libtoolize` to prepare a package to use libtool, 
     * Run `automake --add-missing` to generate the master `Makefile.in` and some other stuffs.
     * Run `autoreconf` to generate the `config.h.in`.
