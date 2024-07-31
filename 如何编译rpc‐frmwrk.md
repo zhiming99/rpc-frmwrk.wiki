@@ -13,7 +13,7 @@
 4. 生成Java框架用到的软件包, 有`openjdk-8`，`swig`和命令行工具`libcommons-cli-java`
 5. 生成JS框架用到的软件包有`npm`.
 6. 安装其他开发工具包. 在上边提到的`buildall-deb.sh`或者`buildall-fed.sh`文件中有完整的安装包列表供参考。
-7. 从`https://github.com/zhiming99/GmSSL.git`下载GMSSL并按照[说明书](https://github.com/zhiming99/GmSSL/blob/master/README.md)，编译安装GMSSL.
+7. 从`https://github.com/zhiming99/GmSSL.git`下载GMSSL并按照[说明书](https://github.com/zhiming99/GmSSL/blob/master/README.md)，编译安装GMSSL. 如果不打算使用GmSSL, 可以不用下载，在后面运行`cfgsel`命令时，追加`--disable-gmssl`。
 8. 从`https://github.com/zhiming99/rpc-frmwrk.git`下载`rpc-frmwrk`的代码树。
 9. 在代码的根目录下，运行如下命令初始化编译环境。
     * `libtoolize` 
