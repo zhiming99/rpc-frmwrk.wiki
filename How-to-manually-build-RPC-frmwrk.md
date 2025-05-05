@@ -18,7 +18,7 @@ For `docker` users and impatient users, [here](https://github.com/zhiming99/rpc-
 8. Setup the building tools in the source root directory.
     * Run `libtoolize` to prepare a package to use libtool, 
     * Run `automake --add-missing` to generate the master `Makefile.in` and some other stuffs.
-    * Run `autoreconf` to generate the `config.h.in`.
+    * Run `autoreconf` to generate the `config.h.in`, or `autoreconf --force --install` if LT_INIT error occurs.
     * Run `autoconf` to generate the `configure` script.
 ### Building on an X86 host:
 1. Run `bash cfgsel -r` or `bash cfgsel -d` to generate makefiles for release/debug build. [`cfgsel`](https://github.com/zhiming99/rpc-frmwrk/blob/master/cfgsel) is a wrapper script of the well-know script `configure`, with some necessary building options.
