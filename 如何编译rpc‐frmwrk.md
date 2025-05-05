@@ -18,7 +18,7 @@
 9. 在代码的根目录下，运行如下命令初始化编译环境。
     * `libtoolize` 
     * 运行`automake --add-missing`生成主`Makefile.in`.
-    * 运行`autoreconf`生成`config.h.in`.
+    * 运行`autoreconf`生成`config.h.in`.如果有`LT_INIT`版本错误，运行`autoreconf --force --install`.
     * 运行`autoconf`生成脚本`configure`.
 ### 在X86平台上编译`rpc-frmwrk`:
 1. 运行`bash cfgsel -r`或者`bash cfgsel -d`生成release版或debug版的Makefile树. release版是编译器优化过的版本，而debug版是没有优化并带有debug symbol的代码，适合调试用。这里[`cfgsel`](https://github.com/zhiming99/rpc-frmwrk/blob/master/cfgsel)是脚本`configure`的wrapper, 并增加了debug/release的命令选项，同时它会转发其他命令选项给`configure`. 比如`rpc-frmwrk`有许多可配置特性, 包括 `gmssl`, `openssl`, `fuse3`, `auth`, `python`, `java`, `js` `testcases`等. 缺省时, 这些特性将全部编译. 但是如果目标系统有资源限制或者额外考虑，可以用`bash cfgsel -[rd] --disable-xxx`关闭一些特性. 比如 `bash cfgsel -r --disable-fuse3 --disable-openssl --disable-js`.
