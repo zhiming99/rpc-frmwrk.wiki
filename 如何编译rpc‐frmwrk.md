@@ -12,7 +12,7 @@
 3. 生成Python框架用到的软件包, ubuntu上是`python3-dev`和`sip-dev`，fedora上，名字略有不同，`python3-devel`和`sip`。还包括`pip`, `numpy` `wheel`这几个重要的python包.
 4. 生成Java框架用到的软件包, 有`openjdk-8`，`swig`和命令行工具`libcommons-cli-java`
 5. 生成JS框架用到的软件包有`npm`. 
-6. `java`和`js`的开发工具安装包比较多，如果网络不太好，下载时需要等待较长的时间。
+6. `java`和`js`的开发工具安装包比较多，如果资源有限的话，可以选择禁用js或java，这样就不用下载相应的开发包了。下面的编译说明中有详细的介绍。
 7. 安装其他开发工具包. 在上边提到的`buildall-deb.sh`或者`buildall-fed.sh`文件中有完整的安装包列表供参考。
 8. 从`https://github.com/zhiming99/GmSSL.git`下载GMSSL并按照[说明书](https://github.com/zhiming99/GmSSL/blob/master/README.md)，编译安装GMSSL. 如果不打算使用GmSSL, 可以不用下载，在后面运行`cfgsel`命令时，追加`--disable-gmssl`。
 9. 从`https://github.com/zhiming99/rpc-frmwrk.git`下载`rpc-frmwrk`的代码树。
