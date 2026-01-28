@@ -30,3 +30,6 @@ For `docker` users and impatient users, [here](https://github.com/zhiming99/rpc-
 
 ### Building on an Raspberry PI:
 * Similiar to X86 build.
+
+### Contact
+If you encounter build issues and need help, you can contact via email: woodhead99@gmail.com or file an issue so that we can help on your issues.
