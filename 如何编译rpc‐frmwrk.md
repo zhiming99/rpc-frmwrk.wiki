@@ -30,8 +30,8 @@
 
 ### 在树梅派上编译`rpc-frmwrk`:
 * 过程同X86上的编译。
-
+### 更详细的说明可参考使用教程[第九节](https://github.com/zhiming99/rpc-frmwrk/blob/master/docs/Tut-HowToBuild_cn-9.md)
 ### 联系我们
 * 如果你遇到编译或者使用的问题，可以通过email:woodhead99@gmail.com或者在问题区提问题的方式联系我们。我们会尽快帮你解决使用中遇到的问题。
-* 更详细的说明可也在使用教程[第九节](https://github.com/zhiming99/rpc-frmwrk/blob/master/docs/Tut-HowToBuild_cn-9.md)找到。
+
 
