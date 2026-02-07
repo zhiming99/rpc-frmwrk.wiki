@@ -7,6 +7,6 @@
    * On the client side, start the daemon by running `rpcrouter -dr 1`
    * And then run `/usr/local/bin/rpcf/ifclismk`
 
-* Note this `HelloWorld` is for `rpc-frmwrk`, but not the RPC program you are supposed to write. For the true `HelloWorld` program, please refer to [`The True HelloWorld`](https://github.com/zhiming99/rpc-frmwrk/blob/master/docs/Tut-HelloWorld_cn-1.md)
+* Note this `HelloWorld` is for `rpc-frmwrk` test, but not the RPC program you are supposed to write. For the true `HelloWorld` program, please refer to [`The True HelloWorld`](https://github.com/zhiming99/rpc-frmwrk/blob/master/docs/Tut-HelloWorld_cn-1.md)
 
 
