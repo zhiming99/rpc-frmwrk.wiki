@@ -10,7 +10,7 @@
 4. 生成Java框架用到的软件包, 有`openjdk-8`，`swig`和命令行工具`libcommons-cli-java`
 5. 生成JS框架用到的软件包有`npm`. 
 6. `java`和`js`的开发工具安装包比较多，如果资源有限的话，可以选择禁用js或java，这样就不用下载相应的开发包了。下面的编译说明中有详细的介绍。
-7. 安装其他开发工具包. 在[tools/Dockerfile](https://github.com/zhiming99/GmSSL/blob/master/tools/Dockerfile)或者[tools/buildall-fed.sh](https://github.com/zhiming99/GmSSL/blob/master/tools/buildall-fed.sh)文件中有完整的安装包列表供参考。
+7. 安装其他开发工具包. Debian/Ubuntu的用户可参考文件[tools/Dockerfile](https://github.com/zhiming99/GmSSL/blob/master/tools/Dockerfile)。Fedora或Centos的用户可以参考文件[tools/buildall-fed.sh](https://github.com/zhiming99/GmSSL/blob/master/tools/buildall-fed.sh)。
 8. 从`https://github.com/zhiming99/GmSSL.git`下载GMSSL并按照[说明书](https://github.com/zhiming99/GmSSL/blob/master/README.md)，编译安装GMSSL. 如果不打算使用GmSSL, 可以不用下载，在后面运行`cfgsel`命令时，追加`--disable-gmssl`。
 9. 从`https://github.com/zhiming99/rpc-frmwrk.git`下载`rpc-frmwrk`的代码树。
 10. 在代码的根目录下，运行如下命令初始化编译环境。
