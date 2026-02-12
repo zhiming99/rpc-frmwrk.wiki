@@ -1,6 +1,6 @@
 [English](https://github.com/zhiming99/rpc-frmwrk/wiki/How-to-manually-build-RPC-frmwrk)
 
-首先，熟悉docker的用户，或者急性子的用户可以参考[这篇文章](https://github.com/zhiming99/rpc-frmwrk/tree/master/tools#quick-start-with-dockerfile)用docker快速搭建一个`rpc-frmwrk`的运行环境。
+首先，熟悉docker的用户，或者急性子的用户可以参考[这篇文章](https://github.com/zhiming99/rpc-frmwrk/blob/master/tools/README_cn.md#%E5%BF%AB%E9%80%9F%E6%9E%84%E5%BB%BArpc-frmwrk%E7%9A%84%E6%96%B9%E6%B3%95)用docker快速搭建一个`rpc-frmwrk`的运行环境。
 
 ## 硬核编译`rpc-frmwrk`的方法
 ### 搭建编译环境
