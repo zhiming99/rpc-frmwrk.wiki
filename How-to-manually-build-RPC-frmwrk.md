@@ -28,7 +28,8 @@ For `docker` users and impatient users, [here](https://github.com/zhiming99/rpc-
 ### Building on an Raspberry PI:
 * Similiar to X86 build.
 
-### More detail information can be found at [rpc-frmwrk tutorial 9]((https://github.com/zhiming99/rpc-frmwrk/blob/master/tools/Tut-HowToBuild_cn-9.md)
+### More Information   
+[RPC-frmwrk Development Tutorial - 9](https://github.com/zhiming99/rpc-frmwrk/blob/master/tools/Tut-HowToBuild_cn-9.md).
 
 ### Contact
 If you encounter build issues and need help, you can contact via email: woodhead99@gmail.com or file an issue so that we can help on your issues.
