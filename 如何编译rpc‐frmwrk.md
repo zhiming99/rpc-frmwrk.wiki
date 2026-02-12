@@ -1,9 +1,6 @@
 [English](https://github.com/zhiming99/rpc-frmwrk/wiki/How-to-manually-build-RPC-frmwrk)
 
 首先，熟悉docker的用户，或者急性子的用户可以参考[这篇文章](https://github.com/zhiming99/rpc-frmwrk/tree/master/tools#quick-start-with-dockerfile)用docker快速搭建一个`rpc-frmwrk`的运行环境。
-## 另一种快速编译`rpc-frmwrk`的途径
-1. 下载如下三个文件 [buildall-deb.sh](https://github.com/zhiming99/rpc-frmwrk/blob/master/tools/buildall-deb.sh), [buildall-fed.sh](https://github.com/zhiming99/rpc-frmwrk/blob/master/tools/buildall-fed.sh), 和[makerpcf.sh](https://github.com/zhiming99/rpc-frmwrk/blob/master/tools/makerpcf.sh)到同一个目录下.
-2. 在debian或者ubuntu类的平台上执行命令`bash buildall-deb.sh`, 或者在fedora上执行命令`bash buildall-fed.sh`。
 
 ## 硬核编译`rpc-frmwrk`的方法
 ### 搭建编译环境
