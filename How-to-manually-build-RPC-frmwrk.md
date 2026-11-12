@@ -9,6 +9,8 @@ For `docker` users and impatient users, [here](https://github.com/zhiming99/rpc-
 * Raspberry Pi users should download `tools/buildall-rasp.sh` and `tools/makerpcf-rasp.sh`.
 * With the required tools instaled, You can also switch to `vscode` to build the `rpcf-frmwrk`.
 * Since `rpc-frmwrk` supports several languages, the build script will download development tools for each language, which will take a relatively long time over a slow connection.
+* Trouble shooting: It often happens the build process could get stuck somewhere. Usually it is because of lack of package, or environment issue. And please don't panic. Most likely consulting an AI agent can quickly get the issue fixed. Or contact me with the information at the bottom.
+
 ## Hardcore building `rpc-frmwrk`
 ### Prepare the building environment
 1. Install the `automake` tools on a typical clean Ubuntu desktop box, including `autoconf, shtool, libtool, automake`
