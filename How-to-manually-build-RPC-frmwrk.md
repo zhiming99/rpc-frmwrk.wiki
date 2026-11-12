@@ -1,7 +1,14 @@
 [中文](https://github.com/zhiming99/rpc-frmwrk/wiki/%E5%A6%82%E4%BD%95%E7%BC%96%E8%AF%91rpc%E2%80%90frmwrk)
 
 For `docker` users and impatient users, [here](https://github.com/zhiming99/rpc-frmwrk/blob/master/tools/README.md#quick-start-with-dockerfile) is an alternative approach for quick start.
-
+## General approach
+* Download the files `tools/buildall-deb.sh` and `tools/makerpcf.sh`.
+* Run `bash buildall-deb.sh cmake` in the command line to build `rpc-frmwrk` with `cmake`.
+* Run `bash buildall-deb.sh` in the command line to build `rpc-frmwrk` with `autotools`.
+* Users of `dnf/yum-based` systems should download `tools/buildall-fed.sh` and `tools/makerpcf.sh`.
+* Raspberry Pi users should download `tools/buildall-rasp.sh` and `tools/makerpcf-rasp.sh`.
+* With the required tools instaled, You can also switch to `vscode` to build the `rpcf-frmwrk`.
+* Since `rpc-frmwrk` supports several languages, the build script will download development tools for each language, which will take a relatively long time over a slow connection.
 ## Hardcore building `rpc-frmwrk`
 ### Prepare the building environment
 1. Install the `automake` tools on a typical clean Ubuntu desktop box, including `autoconf, shtool, libtool, automake`
