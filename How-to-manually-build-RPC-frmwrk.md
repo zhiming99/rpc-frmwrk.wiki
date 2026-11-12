@@ -2,11 +2,11 @@
 
 For `docker` users and impatient users, [here](https://github.com/zhiming99/rpc-frmwrk/blob/master/tools/README.md#quick-start-with-dockerfile) is an alternative approach for quick start.
 ## General approach
-* Download the files `tools/buildall-deb.sh` and `tools/makerpcf.sh`.
-* Run `bash buildall-deb.sh cmake` in the command line to build `rpc-frmwrk` with `cmake`.
+* Download the files [`tools/buildall-deb.sh`](https://github.com/zhiming99/rpc-frmwrk/blob/master/tools/buildall-deb.sh) and [`tools/makerpcf.sh`](https://github.com/zhiming99/rpc-frmwrk/blob/master/tools/makerpcf.sh).
 * Run `bash buildall-deb.sh` in the command line to build `rpc-frmwrk` with `autotools`.
-* Users of `dnf/yum-based` systems should download `tools/buildall-fed.sh` and `tools/makerpcf.sh`.
-* Raspberry Pi users should download `tools/buildall-rasp.sh` and `tools/makerpcf-rasp.sh`.
+* Run `bash buildall-deb.sh cmake` in the command line to build `rpc-frmwrk` with `cmake`.
+* Users of `dnf/yum-based` systems should download [`tools/buildall-fed.sh`](https://github.com/zhiming99/rpc-frmwrk/blob/master/tools/buildall-fed.sh) and `tools/makerpcf.sh`.
+* Raspberry Pi users should download [`tools/buildall-rasp.sh`](https://github.com/zhiming99/rpc-frmwrk/blob/master/tools/buildall-rasp.sh) and [`tools/makerpcf-rasp.sh`](https://github.com/zhiming99/rpc-frmwrk/blob/master/tools/makerpcf-rasp.sh).
 * With the required tools instaled, You can also switch to `vscode` to build the `rpcf-frmwrk`.
 * Since `rpc-frmwrk` supports several languages, the build script will download development tools for each language, which will take a relatively long time over a slow connection.
 * Trouble shooting: It often happens the build process could get stuck somewhere. Usually it is because of lack of package, or environment issue. And please don't panic. Most likely consulting an AI agent can quickly get the issue fixed. Or contact me with the information at the bottom.
